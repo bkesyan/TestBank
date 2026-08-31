@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+*.iml
+
+# Test artifacts
+allure-results/
+allure-report/
+.pytest_cache/
+
+# Local configuration and secrets
+.env
+.env.*
