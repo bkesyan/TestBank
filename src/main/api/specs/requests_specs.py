@@ -3,6 +3,9 @@ from src.main.api.models.login_user_request import LoginUserRequest
 from src.main.api.models.login_user_response import LoginUserResponse
 
 
+class AuthenticationError(Exception):
+    pass
+
 class RequestsSpecs:
     @staticmethod
     def base_headers():
@@ -25,7 +28,7 @@ class RequestsSpecs:
             headers = RequestsSpecs.base_headers()
             headers["Authorization"] = f"Bearer {token}"
             return headers
-        raise Exception("Failed to Login")
+        raise AuthenticationError("Failed to Login")
 
     @staticmethod
     def unauth_headers():

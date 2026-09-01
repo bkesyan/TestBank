@@ -3,9 +3,7 @@ import logging
 from typing import List, Any
 
 from src.main.api.classes.api_manager import ApiManager
-from src.main.api.fixtures.api_fixture import api_manager
 from src.main.api.models.create_user_response import CreateUserResponse
-from src.main.api.models.login_user_response import User
 
 
 @pytest.fixture
